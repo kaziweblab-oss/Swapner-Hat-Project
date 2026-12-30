@@ -1,14 +1,17 @@
+
 import { useState } from "react";
 import { useSelector } from "react-redux";
 import { useTranslation } from "react-i18next";
 import {
   FiSearch,
   FiPhoneCall,
-  FiX,
+  FiHeadphones,
+  FiPhone,
   FiFileText,
   FiCamera,
   FiMic,
   FiZap,
+  FiX,
 } from "react-icons/fi";
 import { FaWhatsapp } from "react-icons/fa";
 import type { RootState } from "../../store/store";
@@ -24,7 +27,11 @@ export const HomePage = () => {
     const translatedName = t(`services.${service.slug}`).toLowerCase();
     const slugName = service.slug.toLowerCase();
 
-    return !query || translatedName.includes(query) || slugName.includes(query);
+    return (
+      !query ||
+      translatedName.includes(query) ||
+      slugName.includes(query)
+    );
   });
 
   return (
@@ -70,7 +77,7 @@ export const HomePage = () => {
           <div className="flex items-center justify-between sm:justify-start sm:gap-4 mb-2">
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-secondary/15 border border-secondary/30 text-secondary text-xs font-bold tracking-wide shadow-sm">
               <FiZap className="text-sm" />
-              <span>{t("hero.badge", "24/7 Fast Service")}</span>
+              <span>{t("hero.badge", "Fast Service")}</span>
             </span>
 
             <div className="relative flex items-center">
@@ -109,7 +116,13 @@ export const HomePage = () => {
                   fill="white"
                   fillOpacity="0.65"
                 />
-                <ellipse cx="16" cy="17" rx="7" ry="5" fill="currentColor" />
+                <ellipse
+                  cx="16"
+                  cy="17"
+                  rx="7"
+                  ry="5"
+                  fill="currentColor"
+                />
                 <path
                   d="M13 12.5V21.5M17 12.3V21.7"
                   stroke="#141414"
@@ -127,7 +140,9 @@ export const HomePage = () => {
 
           <div className="relative space-y-2">
             <h1 className="relative inline-block text-2xl sm:text-4xl font-extrabold text-gray-100 text-left tracking-tight leading-snug">
-              <span className="text-secondary mr-1 font-serif">&ldquo;</span>
+              <span className="text-secondary mr-1 font-serif">
+                &ldquo;
+              </span>
 
               {t("hero.title")}
 
@@ -170,25 +185,66 @@ export const HomePage = () => {
           </div>
         </div>
 
-        {/* Call Button */}
-        <div className="pt-2">
+        {/* Contact Information */}
+        <div className="grid grid-cols-1 sm:grid-cols-3 gap-3 pt-2">
+
+          {/* Hotline */}
           <a
             href="tel:09617792766"
-            className="group relative w-full py-3.5 px-6 rounded-2xl bg-linear-to-r from-secondary via-yellow-400 to-secondary text-primary font-extrabold flex flex-col sm:flex-row items-center justify-center gap-1 sm:gap-3 shadow-[0_8px_25px_-6px_rgba(250,204,21,0.5)] hover:shadow-[0_12px_30px_-4px_rgba(250,204,21,0.7)] hover:-translate-y-0.5 active:translate-y-0 active:scale-[0.99] transition-all duration-200 cursor-pointer overflow-hidden"
+            className="group flex items-center justify-between gap-2 p-3.5 rounded-2xl bg-[#1a1a1a] border border-secondary/25 hover:border-secondary/60 hover:-translate-y-0.5 transition-all duration-200 shadow-lg"
           >
-            <div className="flex items-center gap-2.5 text-base sm:text-lg">
-              <span className="relative flex items-center justify-center">
-                <span className="animate-ping absolute inline-flex h-full w-full rounded-full bg-primary/30 opacity-75" />
-                <FiPhoneCall className="relative text-xl group-hover:rotate-12 transition-transform duration-200" />
-              </span>
-
-              <span>{t("hero.callBtn")}</span>
+            <div className="min-w-0">
+              <p className="text-xs font-bold text-gray-400 mb-1">
+                Hotline
+              </p>
+              <p className="text-sm font-extrabold text-white whitespace-nowrap">
+                09617 792 766
+              </p>
             </div>
 
-            <span className="text-xs sm:text-sm font-bold bg-primary/10 px-2.5 py-0.5 rounded-full">
-              018 45459191
+            <span className="w-9 h-9 shrink-0 rounded-full bg-secondary text-primary flex items-center justify-center text-lg group-hover:scale-110 transition-transform">
+              <FiHeadphones />
             </span>
           </a>
+
+          {/* Free IP Call */}
+          <a
+            href="tel:247"
+            className="group flex items-center justify-between gap-2 p-3.5 rounded-2xl bg-[#1a1a1a] border border-secondary/25 hover:border-secondary/60 hover:-translate-y-0.5 transition-all duration-200 shadow-lg"
+          >
+            <div className="min-w-0">
+              <p className="text-xs font-bold text-gray-400 mb-1">
+                Free IP Call
+              </p>
+              <p className="text-sm font-extrabold text-white">
+                247
+              </p>
+            </div>
+
+            <span className="w-9 h-9 shrink-0 rounded-full bg-secondary text-primary flex items-center justify-center text-lg group-hover:scale-110 transition-transform">
+              <FiPhone />
+            </span>
+          </a>
+
+          {/* Quick Service */}
+          <a
+            href="tel:01845459191"
+            className="group flex items-center justify-between gap-2 p-3.5 rounded-2xl bg-[#1a1a1a] border border-secondary/25 hover:border-secondary/60 hover:-translate-y-0.5 transition-all duration-200 shadow-lg"
+          >
+            <div className="min-w-0">
+              <p className="text-xs font-bold text-gray-400 mb-1">
+                দ্রুত সেবা
+              </p>
+              <p className="text-sm font-extrabold text-white whitespace-nowrap">
+                018 4545 9191
+              </p>
+            </div>
+
+            <span className="w-9 h-9 shrink-0 rounded-full bg-secondary text-primary flex items-center justify-center text-lg group-hover:scale-110 transition-transform">
+              <FiPhoneCall />
+            </span>
+          </a>
+
         </div>
 
         {/* Quick Actions */}
