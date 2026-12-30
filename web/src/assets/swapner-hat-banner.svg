@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 500" width="1200" height="500">
+  <defs>
+    <linearGradient id="gold-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFE033" />
+      <stop offset="100%" stop-color="#F5B000" />
+    </linearGradient>
+    <clipPath id="bee-body-clip">
+      <path d="M 555 245 C 532 282, 538 358, 635 422 C 665 345, 658 265, 618 232 Z" />
+    </clipPath>
+    <style>
+      .bn-text {
+        font-family: 'Hind Siliguri', 'Noto Sans Bengali', 'Kalpurush', 'SolaimanLipi', sans-serif;
+        font-weight: 800;
+        font-size: 168px;
+        stroke-linejoin: round;
+        stroke-linecap: round;
+      }
+    </style>
+  </defs>
+
+  <!-- #111111 Background -->
+  <rect x="0" y="0" width="1200" height="500" fill="#111111" />
+
+  <!-- Golden Crescent Ring -->
+  <path d="M 768 138 A 196 196 0 1 0 622 436 A 184 184 0 1 1 768 138 Z" fill="url(#gold-grad)" />
+  <path d="M 656 432 A 196 196 0 0 0 778 302 A 188 188 0 0 1 656 432 Z" fill="url(#gold-grad)" />
+
+  <!-- Left Word: স্বপ্নের (with outer white & gold border) -->
+  <g transform="translate(88, 326)">
+    <text class="bn-text" fill="none" stroke="#F6C900" stroke-width="26">স্বপ্নের</text>
+    <text class="bn-text" fill="none" stroke="#FFFFFF" stroke-width="16">স্বপ্নের</text>
+    <text class="bn-text" fill="#0B0B0B">স্বপ্নের</text>
+  </g>
+
+  <!-- Right Word: হাট (with outer white & gold border) -->
+  <g transform="translate(792, 326)">
+    <text class="bn-text" fill="none" stroke="#F6C900" stroke-width="26">হাট</text>
+    <text class="bn-text" fill="none" stroke="#FFFFFF" stroke-width="16">হাট</text>
+    <text class="bn-text" fill="#0B0B0B">হাট</text>
+  </g>
+
+  <!-- Bee Left Wings -->
+  <path d="M 555 262 C 498 208, 422 195, 420 240 C 416 280, 482 304, 548 280 Z" fill="#F8F7F2" stroke="#F5B800" stroke-width="4" />
+  <path d="M 548 280 C 498 286, 464 304, 470 328 C 476 350, 524 340, 552 300 Z" fill="#F3F1EA" stroke="#F5B800" stroke-width="4" />
+
+  <!-- Bee Right Wings -->
+  <path d="M 638 248 C 676 172, 745 132, 768 166 C 786 198, 745 264, 650 260 Z" fill="#F8F7F2" stroke="#F5B800" stroke-width="4" />
+  <path d="M 650 260 C 698 242, 742 250, 745 274 C 747 298, 702 310, 654 274 Z" fill="#F3F1EA" stroke="#F5B800" stroke-width="4" />
+
+  <!-- Bee Body & Stripes -->
+  <g clip-path="url(#bee-body-clip)">
+    <path d="M 555 245 C 532 282, 538 358, 635 422 C 665 345, 658 265, 618 232 Z" fill="url(#gold-grad)" />
+    <path d="M 536 266 Q 592 288 648 245 L 656 276 Q 592 318 532 294 Z" fill="#111111" />
+    <path d="M 536 318 Q 600 344 665 288 L 672 318 Q 605 374 542 346 Z" fill="#111111" />
+    <path d="M 560 365 Q 614 386 665 344 L 660 372 Q 614 408 576 388 Z" fill="#111111" />
+    <path d="M 600 398 Q 628 405 650 386 L 635 425 Z" fill="#111111" />
+  </g>
+
+  <!-- Antennas -->
+  <path d="M 548 152 Q 534 118 502 116" fill="none" stroke="#1E1E1E" stroke-width="7" stroke-linecap="round" />
+  <circle cx="500" cy="115" r="14" fill="#1E1E1E" />
+  <circle cx="496" cy="111" r="3.5" fill="#FFFFFF" opacity="0.6" />
+
+  <path d="M 582 142 Q 584 106 618 95" fill="none" stroke="#1E1E1E" stroke-width="7" stroke-linecap="round" />
+  <circle cx="620" cy="94" r="14" fill="#1E1E1E" />
+  <circle cx="616" cy="90" r="3.5" fill="#FFFFFF" opacity="0.6" />
+
+  <!-- Head -->
+  <circle cx="582" cy="195" r="64" fill="url(#gold-grad)" />
+
+  <!-- Eyebrows -->
+  <path d="M 528 162 Q 536 155 544 159" fill="none" stroke="#111111" stroke-width="3.5" stroke-linecap="round" />
+  <path d="M 598 153 Q 607 150 614 155" fill="none" stroke="#111111" stroke-width="3.5" stroke-linecap="round" />
+
+  <!-- Eyes -->
+  <ellipse cx="546" cy="200" rx="13" ry="18" transform="rotate(-10 546 200)" fill="#111111" />
+  <circle cx="542" cy="193" r="4.5" fill="#FFFFFF" />
+  <circle cx="550" cy="206" r="2" fill="#FFFFFF" />
+
+  <ellipse cx="610" cy="186" rx="14" ry="19" transform="rotate(-10 610 186)" fill="#111111" />
+  <circle cx="605" cy="179" r="5" fill="#FFFFFF" />
+  <circle cx="614" cy="192" r="2" fill="#FFFFFF" />
+
+  <!-- Smile & Tongue -->
+  <path d="M 566 219 Q 584 223 600 210 C 602 226, 592 237, 581 235 C 571 234, 565 226, 566 219 Z" fill="#111111" />
+  <path d="M 575 231 Q 584 225 592 231 Q 584 237 575 231 Z" fill="#E53935" />
+</svg>

@@ -1,0 +1,25 @@
+{
+  "sidebar": {
+    "menuTitle": "Menu",
+    "closeMenu": "Close Menu",
+    "loginSignupBtn": "Login / Sign Up",
+    "brandName": "Swapner Hat"
+  },
+  "navbar": {
+    "logoAlt": "Swapner Hat Logo",
+    "openProfileMenu": "Open Profile Menu"
+  },
+  "footer": {
+    "description": "Swapner Hat is always beside you with all essential services in a single call.",
+    "quickLinksTitle": "Quick Links",
+    "home": "Home",
+    "services": "All Services",
+    "about": "About Us",
+    "contact": "Contact",
+    "contactTitle": "Contact Us",
+    "address": "Paurashava, Bangladesh",
+    "phone": "+880 1XXX-XXXXXX",
+    "email": "support@swapnerhat.com",
+    "rightsReserved": "Swapner Hat. All rights reserved."
+  }
+}

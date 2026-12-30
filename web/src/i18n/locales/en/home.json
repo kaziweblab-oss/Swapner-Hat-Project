@@ -1,0 +1,31 @@
+{
+  "hero": {
+    "title": "All Services in One Call",
+    "subtitle": "Just let us know what you need",
+    "searchPlaceholder": "What service are you looking for?",
+    "callBtn": "All Services in One Call"
+  },
+  "services": {
+    "heading": "Our Services",
+    "noResults": "No service found matching \"{{query}}\".",
+    "clearSearch": "Show all services",
+    "home-courier": "Home Courier",
+    "food-plan": "Food Plan",
+    "quick-market": "Quick Market",
+    "home-care": "Home Care",
+    "event": "Event",
+    "health-corner": "Health Corner",
+    "tech-zone": "Tech Zone",
+    "creative-design": "Creative & Design",
+    "education-hub": "Education Hub",
+    "beauty-decor": "Beauty & Decor",
+    "kids-world": "Kids World",
+    "transport": "Transport",
+    "dream-fulfillment": "Dream Fulfillment",
+    "exchange": "Buy & Sell / Exchange",
+    "property-rent": "Property & Rent",
+    "agro-village": "Agro Village",
+    "legal-support": "Legal Support",
+    "jobs-career": "Jobs & Career"
+  }
+}

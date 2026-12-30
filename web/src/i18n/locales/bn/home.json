@@ -1,0 +1,31 @@
+{
+  "hero": {
+    "title": "এক কলেই সকল সেবা",
+    "subtitle": "যা দরকার, শুধু জানান",
+    "searchPlaceholder": "কী সেবা খুঁজছেন?",
+    "callBtn": "এক কলেই সকল সেবা"
+  },
+  "services": {
+    "heading": "আমাদের সেবাসমূহ",
+    "noResults": "\"{{query}}\" নামে কোনো সেবা পাওয়া যায়নি।",
+    "clearSearch": "সব সেবা দেখুন",
+    "home-courier": "হোম কুরিয়ার",
+    "food-plan": "ফুডপ্ল্যান",
+    "quick-market": "ঝটপট বাজার",
+    "home-care": "গৃহবন্ধু",
+    "event": "ইভেন্ট",
+    "health-corner": "স্বাস্থ্যকোণ",
+    "tech-zone": "টেক অঙ্গন",
+    "creative-design": "রূপকার",
+    "education-hub": "বিদ্যাকুঞ্জ",
+    "beauty-decor": "সাজসজ্জা",
+    "kids-world": "খুদে রাজ্য",
+    "transport": "যানবাহন",
+    "dream-fulfillment": "স্বপ্নপূরণ",
+    "exchange": "হাতবদল",
+    "property-rent": "নীড়ের খোঁজ",
+    "agro-village": "এগ্রোপল্লী",
+    "legal-support": "আইনসংযোগ",
+    "jobs-career": "জীবিকালয়"
+  }
+}

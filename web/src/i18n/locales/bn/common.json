@@ -1,0 +1,25 @@
+{
+  "sidebar": {
+    "menuTitle": "মেনু",
+    "closeMenu": "মেনু বন্ধ করুন",
+    "loginSignupBtn": "লগইন / সাইন আপ",
+    "brandName": "স্বপ্নের হাট"
+  },
+  "navbar": {
+    "logoAlt": "স্বপ্নের হাট লোগো",
+    "openProfileMenu": "প্রোফাইল মেনু খুলুন"
+  },
+  "footer": {
+    "description": "জীবনের প্রতিটি প্রয়োজনে এক কলেই সকল সেবা নিয়ে স্বপ্নের হাট সবসময় আপনার পাশে।",
+    "quickLinksTitle": "গুরুত্বপূর্ণ লিংক",
+    "home": "হোম",
+    "services": "সকল সেবা",
+    "about": "আমাদের সম্পর্কে",
+    "contact": "যোগাযোগ",
+    "contactTitle": "যোগাযোগ করুন",
+    "address": "পৌরসভা, বাংলাদেশ",
+    "phone": "+৮৮০ ১XXX-XXXXXX",
+    "email": "support@swapnerhat.com",
+    "rightsReserved": "স্বপ্নের হাট। সর্বস্বত্ব সংরক্ষিত।"
+  }
+}
